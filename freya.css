@@ -1,0 +1,843 @@
+* {
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: flex;
+    position: absolute;
+    top:30px;
+    width: 100%;
+    gap:10px;
+    position: fixed;
+    z-index: 5;
+  }
+header .wrapper {
+    width: 100%;
+    max-width: 1200px;
+    background: white;
+    margin: 0 auto;
+    display: flex;
+    gap:10px;
+    border-radius: 25px;
+    opacity: 60%;
+    
+}
+header  .wrapper > div {
+   
+    display: flex;
+    min-height: 60px;
+    align-items: center;
+/** justify-content: center;*/
+}
+header .header-left {
+    flex:3;
+    gap:30px;
+    color: black;
+}
+header .header-left nav a {
+    gap:40px;
+    color: black;
+    margin-right: 30px;
+    transition: background 0.3s;
+    }
+header .header-left nav a:hover {
+    background-color: lightblue;
+    }
+    .logo-freya a {
+        color: white;
+    }
+header .header-left a {
+    text-decoration: none;
+        }
+header .header-left .logo-freya  {
+    background: black;
+    margin-left: 20px;
+    border-radius: 1.375rem;
+    border-bottom-right-radius: 0;
+    line-height: 1;
+    color:white;
+    font-size: 1rem;
+    text-transform: uppercase;
+    padding: 7px 10px 7px 13px;
+    font-family: "jost", sans-serif;
+}
+header .header-right {
+    flex:1;
+    gap: 30px;
+    justify-content: right;
+    margin-right: 30px;
+    }
+/**  MAIN*/
+.banner > div {
+    background: lightgreen;
+    min-height: 60px;
+    margin: 5px 0;
+}
+.banner > .banner-image {
+   
+    max-height: 100vh;
+    overflow: hidden;
+    display: flex;
+    align-items: center;
+    }
+    .banner .banner-image img {
+        height: 100%;
+        width: 100%;
+        object-fit: cover;
+    }
+.banner .banner-info {
+        display: flex;
+        width: 100%;
+        height: 260px;
+        background: #020024;
+        color: white;
+        align-items: end;
+        gap: 10px;
+        position: absolute;
+        bottom: 0;
+        background: linear-gradient(0deg,rgba(2, 0, 36, 1) 0%, rgba(0,0,0,0.67) 55%, rgba(0, 0, 0, 0) 100%);
+        }
+        .banner .banner-info .wrapper {
+            width: 100%;
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap:10px;
+            margin-bottom: 40px;
+            margin-left: 100px;
+        }
+    .banner .banner-info .wrapper > div {
+        background: #00000018;
+        min-height: 60px;
+        margin: 5px 0;
+        flex: 1;
+    }
+    .wrapper .banner-info-left h2 {
+        font-size: 3rem;
+    }
+    
+    .banner .banner-info-right {
+        display: flex;
+        justify-content: center;
+        align-items: center;
+    }
+    .banner .banner-info-right a {
+        text-decoration: none;
+        border: 2px solid white;
+        padding: 8px 30px;
+        color:white;
+    }
+    .banner .banner-info-right a:hover {
+        background: white;
+        color: black;
+        border-color: white;
+    }
+    .Services {
+       text-align: justify;
+        margin: 5px 0;
+       
+        
+    }
+    .Services > * {
+       
+        margin: 5px auto;
+        max-width: 1200px;
+        text-align: justify;
+        justify-content: center;
+        width: 100%;
+        display: flex;
+       
+    }
+    
+    .Services .content .content-item {
+        padding: 10px;
+        flex: 1;
+        flex-direction: column;
+        display: flex;
+        gap: 10px;
+        text-align: justify;
+    }
+.Services .content-item > * {
+    width: 100%;
+}
+.Services .content-item > img {
+    max-height: 360px;
+    object-fit: cover;
+}
+.Services .content-item h4 {
+    text-transform: uppercase;
+    font-size: 600;
+    justify-content: center;
+    text-align: center;
+}
+.Services .content-item p {
+    text-align: justify;
+    justify-content: center;
+    text-align: center;
+}
+.museo {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background: url("banner_1.jpg") center center no-repeat;
+    
+    
+}
+.museo .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.museo .content h2 {
+font-size: 4rem;
+}
+.cofe > *{
+    display: flex;
+    text-align: justify;
+    justify-content: center;
+    max-width: 1200px;
+    margin: 5px auto;
+    margin-top: 90px;
+    width: 80%;
+}
+.cofe p {
+    text-align: justify;
+    margin-top: 30px;
+    margin-bottom: 90px;
+    margin: 0 auto;
+    width: 80%;
+}
+.cofe h2 {
+    font-size: 2rem;
+}
+.cofe-image {
+    display: flex;
+    justify-content: center;
+    gap:30px;
+}
+.cofe-image1 {
+    text-align: center;
+    justify-content: center;
+    gap: 30px;
+    margin: 30px auto;
+
+}
+.cofe-image2 {
+    text-align: center;
+    justify-content: center;
+    gap: 30px;
+    margin-top: 30px;
+    display: flex;
+
+}
+.Atouch {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    background: url("banner_2.jpg") center center no-repeat;
+}
+.Atouch .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.Atouch .content h2 {
+    font-size: 4rem;
+}
+.Remereo {
+    width: 100%;
+    height: 500px;
+    margin-top: 150px;
+    background-size: cover;
+    background: url("banner_3.jpg") center center no-repeat;
+}
+.Remereo .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.Remereo .content h2 {
+    font-size: 4rem;
+}
+.Exquisite {
+    width: 100%;
+    height: 500px;
+    margin-top: 150px;
+    background-size: cover;
+    background: url("banner_4.jpg") center center no-repeat;
+}
+.Exquisite .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+}
+.Exquisite .content h2 {
+    font-size: 4rem;
+}
+.footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: grey;
+    flex-direction: column;
+}
+.footer .icon {
+    
+    gap: 10px;
+    justify-content: center;
+    margin-bottom: 50px ;
+    margin-top: 50px;
+    max-width: 1200px;
+    
+}
+.footer .padding {
+    background-color:grey;
+    color: white;
+    
+}
+.Recognitions {
+    width: 100%;
+    height: 500px;
+    margin-top: 10px;
+    background-size: cover;
+    color: white;
+    background: url("banner_3.jpg") center center no-repeat;
+} 
+.Recognitions .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.Recognitions .content h2 {
+    font-size: 4rem;
+}
+.Recognitions .cofe a {
+    text-decoration: none;
+}
+.Recognitions-image .image2 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap:30px;
+}
+.Recognitions-image .image2 > img {
+    border: 2px solid;
+}
+.Recognitions-image .image3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+    gap: 30px;
+}
+.Recognitions-image .image3 > img {
+    border: 2px solid;
+}
+.Hire {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    color: white;
+    background: url("projects_header.jpg") center center no-repeat;
+}
+.Hire .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.Hire .content h2 {
+    font-size: 4rem;
+}
+.contact-container {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  max-width: 1000px;
+  margin: 0 auto;
+  background: #e3e1e1;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.contact-info,
+.contact-form {
+  flex: 1;
+  min-width: 300px;
+  padding: 30px;
+}
+
+.contact-info h2,
+.contact-form h2 {
+  margin-bottom: 15px;
+  color: #333;
+}
+
+.contact-info p {
+  margin-bottom: 8px;
+  color: #555;
+}
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 15px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  font-size: 15px;
+}
+
+.contact-form button {
+  background-color: #5ac7b1;
+  color: white;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+}
+
+.contact-form button:hover {
+  background-color: #48b29f;
+}
+
+iframe {
+  width: 100%;
+  height: 200px;
+  border: 0;
+  border-radius: 8px;
+  margin-top: 10px;
+}
+
+@media (max-width: 768px) {
+  .contact-container {
+    flex-direction: column;
+  }
+}
+.Stylish {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    color: white;
+    background: url("about_header.jpg") center center no-repeat;
+}
+.Stylish .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+}
+.Stylish .content h2 {
+    font-size: 4rem;
+}
+.Our {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    color: white;
+    background: url("about_team.jpg") center center no-repeat;
+    transform: translate3d(0px, 3px, 0px);
+    background-size: cover;
+    background-position: center;
+}
+.Our .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+}
+.Our .content h2 {
+    font-size: 4rem;
+}
+.Partners{
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 3rem;
+    font-style:inherit;
+}
+.Padding  {
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    gap:30px;
+}
+.Padding1  {
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    gap:30px;
+}
+.Padding2  {
+    display: flex;
+    margin-top: 50px;
+    text-align: center;
+    justify-content: center;
+    font-size: 1.4rem;
+    gap:30px;
+}
+.Padding3  {
+    display: flex;
+    margin-top: 50px;
+    text-align: left;
+    justify-content: center;
+    font-size: 1.4rem;
+    gap:30px;
+}
+.Recruitments {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    color: white;
+    background: url("about_careers.jpg") center center no-repeat;
+    transform: translate3d(0px, 3px, 0px);
+    background-size: cover;
+    background-position: center;
+    margin-top: 90px;
+}
+.Recruitments .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+}
+.Recruitments .content h2 {
+    font-size: 4rem;
+}
+.Places-info h2 {
+    display: flex;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 3rem;
+    margin-bottom: 60px;
+}
+.Senior {
+    display: flex;
+    gap:80px;
+    margin-left: 60px;
+    margin-bottom: 150px;
+}
+.Senior h3 {
+    font-size: 2rem;
+}
+.Eligibility h3 {
+    display: flex;
+    margin-top: 30px;
+    margin-bottom: 15px;
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    font-size: 1.5rem;
+}
+.Eligibility-info {
+    display: flex;
+    justify-content: center;
+    text-align: justify;
+    align-items: center;
+}
+.Eligibility .Eligibility-info li {
+    display: list-item;
+    margin-bottom: 8px;
+}
+.Photographer {
+    display: flex;
+    gap:80px;
+    margin-left: 60px;
+    margin-bottom: 20px;
+    margin-top: 200px;
+}
+.Photographer h2 {
+    font-size: 2rem;
+}
+.Eligibility-info li {
+    display: list-item;
+    margin-bottom: 8px;
+}
+.Infomation {
+    display: flex;
+    margin-top: 40px;
+}
+.Apply {
+    margin-left: 60px;
+    
+}
+.Design {
+    width: 100%;
+    height: 500px;
+    background-size: cover;
+    color: white;
+    background: url("blog_header.jpg") center center no-repeat;
+    transform: translate3d(0px, 3px, 0px);
+    background-size: cover;
+    background-position: center;
+    
+}
+.Design .content {
+    width: 100%;
+    height: 100%;
+    background-color: #00000088;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    
+}
+.Design .content h2 {
+    font-size: 4rem;
+}
+.Inspiration {
+    margin-top: 50px;  
+    margin-left: 40px;
+}
+.Inspiration h3 {
+    font-size: 2rem;
+}
+.Inspiration1 {
+    display: flex;
+    margin-left: 290px;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.Inspiration1-img p {
+    text-align: justify;
+}
+.Cozy {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    margin-top: 60px;
+    gap: 30px;
+}
+.Cozy-img1 {
+    margin-right: 60px;
+}
+.Cozy-padding {
+    text-align: justify;
+    display: flex;
+    margin-left: 360px;
+}
+.Renovation {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+    margin-top: 40px;
+}
+.Renovation-info {
+    margin-left: 40px;
+}
+.Renovation-info h3 {
+    font-size: 2rem;
+}
+.Renovation1 p {
+    text-align: justify;
+    margin-right: 300px;
+    margin-left: 250px;
+    margin-top: 30px;
+}
+.Cozy h3 {
+    font-size: 2rem;
+}
+.Living {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+}
+.Living1 h3 {
+    font-size: 2rem;
+}
+.Living2 p {
+    text-align: justify;
+    margin-right: 250px;
+    margin-left: 250px;
+    margin-top: 30px;
+}
+.Design-info {
+   
+    justify-content: center;
+    text-align: center;
+    align-items: center;
+    }
+.Design-info1 {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.Design-info2 {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+.Design-info3 {
+    display: flex;
+    text-align: center;
+    align-items: center;
+    justify-content: center;
+}
+    .Design-info a {
+        display: flex;
+        color:black;
+        text-align: center;
+        margin-top: 10px;
+        gap: 30px;
+    }
+.Design-padding {
+    display: flex;
+    justify-content: center;
+    text-align: justify;
+    margin-top: 30px;
+    margin-bottom: 30px;
+    align-items: center;
+}
+.Design-img {
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 40px;
+}
+.Design-img1 {
+    display: flex;
+    gap: 30px;
+    justify-content: center;
+}
+
+
+
+
+
+.pagination {
+  display: flex;
+  justify-content: center;
+  list-style: none; 
+  padding: 0px;
+}
+
+.pagination li a {
+  display: block; 
+  padding: 8px 12px;
+  text-decoration: none;
+  border: 1px solid gray;
+  color: black;
+  margin: 0 4px;
+  border-radius: 5px;
+}
+.pagination li  :hover {
+    background: black;
+    color: white;
+}
+
+.img-fluid {
+    max-width: 100%;
+    height: auto;
+}
+.mt-4 {
+    margin-top: 1.8rem;
+}
+.col-auto {
+    display: flex;
+    text-align: justify;
+    align-items: center;
+    justify-content: center;
+}
+.col > h5 {
+    font-size: 1.6  rem;
+}
+
+main .pt-9 {
+    margin-top: 200px;
+}
+.col-lg-auto {
+    margin-top: 30px;
+    margin-bottom: 30px;
+}
+.projects-content {
+    margin-top: 30px;
+    text-align: justify;
+
+}
+.projects1-img {
+    width: 1200px;
+    display: flex;
+    height: 600px;
+    margin-top: 30px;
+    justify-content: center;
+    margin-left: auto;
+    margin-right: auto;
+}
+.projects-content-padding {
+    text-align: justify;
+    gap: 10px;
+    justify-content: center;
+    align-items: center;
+    margin: 0 auto
+    
+}
+.projects-content-img {
+    display: flex;
+    gap: 35px;
+    text-align: justify;
+    justify-content: center;
+    margin-top: 40px;
+}
